@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfUser xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <User xsi:type="Admin">
+    <Username>admin</Username>
+    <HashedPassword>240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9</HashedPassword>
+    <Role>admin</Role>
+  </User>
+</ArrayOfUser>
