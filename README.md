@@ -22,15 +22,6 @@ LoginApp:
     -Program.cs
     -LoginApp.csproj
 
-
-# První inicializace bashi:
-git init
-git add .
-git commit -m "První verze LoginApp"
-git remote add origin https://github.com/TVOJE_JMENO/LoginApp.gi
-git push -u origin main
-
-
 # Každá další změna v bashi:
 git add .
 git commit -m "Popis změny"
